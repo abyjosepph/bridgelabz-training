@@ -12,6 +12,7 @@ Daily practice and assignments from the Capgemini training.
 
 | Date | Topic folder | Work done | Issues faced |
 
+
 | 22-12-2026 | programmingelement | Level 1 and Level 2 practice programs | Minor errors in handout |
 | 25-12-2026 | controlflow | Level 1, Level 2 and Level 3 practice programs | Missing name prefix in commit message |
 | 26-12-2026 | programprerequisites | Worked on control flow, programming elements and arrays | Incorrect branching structure, fixed |
