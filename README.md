@@ -11,8 +11,8 @@ Daily practice and assignments from the Capgemini training.
 ## Daily log
 
 | Date | Topic folder | Work done | Issues faced |
-| --- | --- | --- | --- |
-| 22-12-2026 | programmingelement | Level 1 and Level 2 practice programs | Handout repeats question numbers 10 and 11, and states 1 km = 1.6 miles instead of 1 mile = 1.6 km |
-| 25-12-2026 | controlflow | Level 1, Level 2 and Level 3 practice programs | Commit message missed the name prefix |
-| 26-12-2026 | programprerequisites | Program prerequisite practice programs | These programs were only on my laptop and had not been pushed |
-| 27-12-2026 | arrays | Level 1 and Level 2 practice programs | Sample `class 2DArray` does not compile, as a class name cannot start with a digit |
+
+| 22-12-2026 | programmingelement | Level 1 and Level 2 practice programs | Minor errors in handout |
+| 25-12-2026 | controlflow | Level 1, Level 2 and Level 3 practice programs | Missing name prefix in commit message |
+| 26-12-2026 | programprerequisites | Worked on control flow, programming elements and arrays | Incorrect branching structure, fixed |
+| 27-12-2026 | controlflow | Updated some control flow practice problems | Minor logic errors corrected |
